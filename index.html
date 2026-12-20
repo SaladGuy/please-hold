@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; script-src-attr 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Please Hold ($PLSHOLD) · Solana meme coin &amp; Time Receipts</title>
+  <meta name="description" content="Please Hold ($PLSHOLD) is a Solana meme project for everyone stuck on hold. Time a call, save a free Time Receipt and find official project links.">
+  <link rel="canonical" href="https://saladguy.github.io/please-hold/">
+  <meta name="theme-color" content="#ffce19">
+  <meta property="og:url" content="https://saladguy.github.io/please-hold/">
+  <meta property="og:title" content="Please Hold · $PLSHOLD">
+  <meta property="og:site_name" content="Please Hold">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Your call is important to us. Get a receipt for the time you spent on hold.">
+  <meta property="og:image" content="https://saladguy.github.io/please-hold/share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Please Hold. $PLSHOLD. A bored Earth on a red rotary phone.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ChefMissclick">
+  <meta name="twitter:title" content="Please Hold · $PLSHOLD">
+  <meta name="twitter:description" content="47 minutes on hold. Wrong department. At least you got a receipt.">
+  <meta name="twitter:image" content="https://saladguy.github.io/please-hold/share.jpg">
+  <meta name="twitter:image:alt" content="Please Hold. $PLSHOLD. A bored Earth on a red rotary phone.">
+  <link rel="icon" type="image/png" sizes="96x96" href="icon.png">
+  <link rel="preload" href="bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css" integrity="sha384-Ow3F0qX6/kh8bj+3+nDuO3NSfwqpit0sCFrCVSTi2IeAmGFZpvSslbf3wHPyo0ju">
+  <script defer src="ticket.js" integrity="sha384-zT3di0X5NfJao459ifUhrOiaEMagXPbAvGYM+Xs8+uMyrDjw8l3btC6toP7iv8+a"></script>
+  <script defer src="main.js" integrity="sha384-+XAe/K11BEMxYCpsdT7XB8y31JsMCYOjKzm2aiGrf4CdPAUxU4Y2u49Wb9OYvzrT"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Skip to content</a>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="handset" viewBox="0 0 52 50">
+      <g stroke="currentColor" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round">
+        <path fill="#ff4529" d="M5 6Q1 9 3 19C6 32 20 44 31 46Q39 48 43 42L47 36Q48 33 45 31L36 26Q33 24 31 27L27 32Q19 27 16 21L21 17Q23 15 21 12L15 4Q13 1 10 3Z"/>
+        <path d="M7 6l10 13m11 12 15 10M29 9l2-6m4 10 7-7m-2 13 8-2"/>
+      </g>
+    </symbol>
+    <symbol id="slip" viewBox="0 0 24 24">
+      <path d="M5 2l3.5 2L12 2l3.5 2L19 2v20l-3.5-2-3.5 2-3.5-2L5 22zm4 6h6m-6 4h6m-6 4h3"/>
+    </symbol>
+    <symbol id="coin" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><path d="M15.1 9q-.6-1.6-3-1.6c-3.7 0-4.1 4.1-.1 4.6s3.7 4.6 0 4.6q-2.6 0-3.3-1.9M12 5.5V7m0 10v1.5"/>
+    </symbol>
+    <symbol id="copy-icon" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4q-1 0-1-2V5q0-2 2-2h9q2 0 2 2"/>
+    </symbol>
+    <symbol id="burst" viewBox="0 0 36 36"><path d="M18 1v34M1 18h34M6 6l24 24M6 30 30 6" stroke-width="5.6" stroke-linecap="butt"/></symbol>
+    <symbol id="send-icon" viewBox="0 0 24 24"><path d="m2 11 20-8-4 18-7-5-3 3v-6Zm6 2 9-6-6 9"/></symbol>
+  </svg>
+  <header class="wrap head">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#handset"/></svg>Please Hold</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#coin-info">The coin</a>
+      <a href="#receipts">Time Receipts</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button id="music" type="button" aria-label="Play hold music" aria-pressed="false">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span>Hold music</span>
+      <svg class="play" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 2Q3 .5 4.5 1.5L14 7Q15.6 8 14 9L4.5 14.5Q3 15.5 3 14Z"/></svg>
+      <svg class="pause" aria-hidden="true" viewBox="0 0 16 16"><path d="M2 2h4v12H2zM10 2h4v12h-4z"/></svg>
+    </button>
+    <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="open-line" d="M2 6h20M2 12h20M2 18h20"/><path class="close-line" d="M4 4l16 16M4 20 20 4"/></svg>
+    </button>
+    <span id="audio-note" role="status" hidden></span>
+  </header>
+  <main id="content">
+    <section class="wrap hero" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">Please<br><span class="word">Hold<span class="dot">.</span></span><span class="tag">$PLSHOLD</span></h1>
+        <p>A Solana meme coin for everyone who’s waited 47 minutes to hear “wrong department.”</p>
+        <div class="cta">
+          <a class="button dark" href="#receipts"><svg aria-hidden="true"><use href="#slip"/></svg>Make a receipt</a>
+          <a class="button light" href="#coin-info"><svg aria-hidden="true"><use href="#coin"/></svg>Coin info</a>
+        </div>
+      </div>
+      <div class="illustration">
+        <img src="on-hold.webp" width="1254" height="1254" fetchpriority="high" alt="A bored Earth sits on a red rotary phone, listening to hold music.">
+      </div>
+    </section>
+    <div class="tape" aria-hidden="true"><div class="strip">
+      <span>Your call is important to us</span><svg><use href="#burst"/></svg><span>All agents are busy</span><svg><use href="#burst"/></svg>
+      <span>Please stay on the line</span><svg><use href="#burst"/></svg><span>Your call is important to us</span><svg><use href="#burst"/></svg>
+      <span>All agents are busy</span><svg><use href="#burst"/></svg><span>Please stay on the line</span><svg><use href="#burst"/></svg><span>Your call is important to us</span>
+    </div></div>
+    <section id="receipts" class="receipts" aria-labelledby="receipt-heading">
+      <div class="wrap creator">
+        <div class="receipt-controls">
+          <h2 id="receipt-heading">Get a receipt.</h2>
+          <p>Time your call or enter a past wait. Add an hourly rate to see what those minutes were worth.</p>
+          <noscript>Turn on JavaScript in your browser to use the receipt maker.</noscript>
+          <div class="controls">
+            <div id="tabs" role="group" aria-label="Choose a time source">
+              <button aria-pressed="true" id="manual">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M4 20l5-1 12-12-4-4L5 15zM14 6l4 4"/>
+                </svg>
+                Enter time
+              </button>
+              <button aria-pressed="false" id="live">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <circle cx="12" cy="14" r="8"/>
+                  <path d="M10 2h4m-2 0v4m6 2 2-2m-8 8 3-3"/>
+                </svg>
+                Live timer
+              </button>
+            </div>
+            <div class="timing field" id="manualbox">
+              <label>
+                Hours
+                <input id="hours" maxlength="2" inputmode="numeric" value="00" autocomplete="off">
+              </label>
+              <label>
+                Minutes
+                <input id="mins" maxlength="2" inputmode="numeric" value="47" autocomplete="off">
+              </label>
+              <label>
+                Seconds
+                <input id="secs" maxlength="2" inputmode="numeric" value="12" autocomplete="off">
+              </label>
+            </div>
+            <div id="clockbox" class="field" hidden>
+              <span class="label">Time on hold</span>
+              <div>
+                <output id="watch" role="timer" aria-live="off">00:00:00</output>
+                <button id="start">Start</button>
+                <button id="reset" aria-label="Reset timer" title="Reset timer">
+                  <svg aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 1 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="pair field">
+              <div class="rateWrap">
+                <label for="rate">
+                  Hourly rate
+                  <small>(optional)</small>
+                </label>
+                <span class="rate box">
+                  <input aria-label="Hourly rate" type="text" inputmode="decimal" id="rate" autocomplete="off" maxlength="7" value="15" placeholder="Skip">
+                  <b>
+                    <select aria-label="Currency" id="unit">
+                      <option>EUR</option>
+                      <option>USD</option>
+                      <option>GBP</option>
+                      <option>CAD</option>
+                      <option>AUD</option>
+                      <option>INR</option>
+                      <option>PLN</option>
+                    </select>
+                  </b>
+                </span>
+              </div>
+              <label>
+                Call outcome
+                <b class="box">
+                  <select aria-label="Call outcome" id="outcome">
+                    <option>Wrong department</option>
+                    <option>Transferred again</option>
+                    <option>Got disconnected</option>
+                    <option>Told to go online</option>
+                    <option>Still waiting</option>
+                    <option>I hung up</option>
+                    <option>Got a callback</option>
+                    <option>Issue resolved</option>
+                    <option>No answer</option>
+                  </select>
+                </b>
+              </label>
+            </div>
+            <div id="warning" role="alert" hidden></div>
+            <div class="actions">
+              <button class="primary" id="save" disabled>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/>
+                </svg>
+                Save PNG
+              </button>
+              <button class="alt" id="copy" disabled>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <rect x="8" y="8" width="12" height="13" rx="2"/>
+                  <path d="M5 16H4q-1 0-1-2V5q0-2 2-2h9q2 0 2 2"/>
+                </svg>
+                Copy caption
+              </button>
+              <button type="button" class="alt" id="share" hidden disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="6" cy="12" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>
+                Share
+              </button>
+            </div>
+            <p class="hint" id="message" aria-live="polite">Sample receipt. Enter your own wait to personalize it.</p>
+          </div>
+        </div>
+        <figure>
+          <div id="sheet">
+            <svg class="marks" aria-hidden="true" viewBox="0 0 84 78"><path d="m22 13 27 35m12-42 6 29M8 54l28 12"/></svg>
+            <canvas id="paper" width="840" height="1210" role="img" aria-label="Time Receipt preview"></canvas>
+          </div>
+        </figure>
+      </div>
+    </section>
+    <section class="details" id="coin-info" aria-labelledby="details-title">
+      <div class="wrap about">
+        <img class="mars" width="924" height="924" loading="lazy" decoding="async" src="you-too.webp" alt="Earth and Mars are both on hold. Earth asks, “You too?”">
+        <div>
+          <h2 id="details-title">The coin.</h2>
+          <p>The hold music stops. You sit up straight. It’s an announcement that the hold music will continue.</p>
+          <p>That’s the moment behind Please Hold.</p>
+          <dl>
+            <div><dt>Ticker</dt><dd>$PLSHOLD</dd></div>
+            <div><dt>Network</dt><dd>Solana</dd></div>
+            <div><dt>Launchpad</dt><dd><a href="https://pump.fun/" target="_blank" rel="noopener noreferrer" aria-label="Pump.fun homepage">Pump.fun</a></dd></div>
+          </dl>
+          <div class="contract" id="contract" data-mint="">
+            <h3>Contract address <span>(Solana mint)</span></h3>
+            <div class="mint-field"><code id="address">Pending launch</code>
+              <button type="button" id="copy-mint" aria-label="Copy contract address" disabled><svg aria-hidden="true"><use href="#copy-icon"/></svg><span>Copy</span></button>
+            </div>
+            <p id="mint-msg" role="status">No verified address yet. Anyone can copy a name or ticker.</p>
+          </div>
+          <nav id="official" aria-label="Official project links">
+            <a href="https://x.com/ChefMissclick" target="_blank" rel="noopener noreferrer" aria-label="ChefMissclick on X"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M18.5 2h3.4l-7.5 8.6L23.2 22h-6.9l-5.4-7.2L4.6 22H1.2l8.1-9.3L.9 2h7.1l4.9 6.5zm-1.2 18h1.9L7 3.9H5z"/></svg> @ChefMissclick</a>
+            <a href="https://t.me/ChefMissclick" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#send-icon"/></svg>Telegram</a>
+            <a href="https://github.com/SaladGuy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+    <section class="faq" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap questions">
+        <div><h2 id="faq-heading">FAQ</h2><p>No need to press 1.</p></div>
+        <div class="answers">
+          <details>
+            <summary>Do I need a wallet?</summary>
+            <p>No. Anyone can use the receipt maker for free. This page never asks you to connect a wallet, sign a transaction or enter a recovery phrase.</p>
+          </details>
+          <details>
+            <summary>Can I get a refund?</summary>
+            <p>If only. A Time Receipt is a joke about the cost of waiting. It’s based on your own numbers and has no cash value. Divide your wait in seconds by 3,600 and multiply by your hourly rate to get the estimate.</p>
+          </details>
+          <details>
+            <summary>Where does my data go?</summary>
+            <p>The app runs in this tab. It doesn’t upload your entries, record calls or use analytics. Reloading clears the timer. Your saved receipt and caption include any hourly rate you enter, so clear the rate first if you prefer.</p>
+          </details>
+          <details>
+            <summary>How can I check the coin?</summary>
+            <p>Compare the full Solana mint address here with the public launch announcement. Don’t trust a matching ticker, logo or private message. Until the address is confirmed, the Pump.fun link goes to the general launchpad.</p>
+          </details>
+          <details>
+            <summary>Who’s on the other end?</summary>
+            <p>@ChefMissclick. The recipe said “add mint.” He may have misunderstood.</p>
+          </details>
+        </div>
+      </div>
+      <p class="wrap risk"><strong>Risk notice.</strong> $PLSHOLD is a meme project for entertainment. Meme coins can lose all their value and may be difficult to sell. No returns are promised. Time Receipts have no cash value. This site shares project information and offers no financial advice.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="#top"><svg aria-hidden="true"><use href="#handset"/></svg>Please Hold</a>
+      <span>Made by <a href="https://x.com/ChefMissclick" rel="noopener noreferrer" target="_blank">@ChefMissclick</a></span>
+      <a class="top-link" href="#top">Back to top</a>
+    </div>
+  </footer>
+  <dialog id="fallback" aria-labelledby="fallback-title">
+    <button id="closefb" aria-label="Close">×</button>
+    <h2 id="fallback-title">Copy caption</h2>
+    <textarea id="caption" rows="6" readonly aria-label="Receipt caption"></textarea>
+  </dialog>
+  <img id="earth" alt="" src="earth.webp" hidden>
+</body>
+</html>
