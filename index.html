@@ -6,14 +6,14 @@
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Please Hold ($PLSHOLD) · Solana meme coin &amp; Time Receipts</title>
-  <meta name="description" content="Please Hold ($PLSHOLD) is a Solana meme project for everyone stuck on hold. Time a call or make a free Time Receipt for the wait.">
+  <meta name="description" content="Please Hold ($PLSHOLD) is live on Solana. Check the mint and creator, time a call or make a free Time Receipt for your wait.">
   <link rel="canonical" href="https://saladguy.github.io/please-hold/">
   <meta name="theme-color" content="#ffce19">
   <meta property="og:url" content="https://saladguy.github.io/please-hold/">
   <meta property="og:title" content="Please Hold · $PLSHOLD">
   <meta property="og:site_name" content="Please Hold">
   <meta property="og:type" content="website">
-  <meta property="og:description" content="Your call is important to us. Get a receipt for the time you spent on hold.">
+  <meta property="og:description" content="$PLSHOLD is live on Solana. Your call is still on hold. Get a receipt for the wait.">
   <meta property="og:image" content="https://saladguy.github.io/please-hold/share.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ChefMissclick">
   <meta name="twitter:title" content="Please Hold · $PLSHOLD">
-  <meta name="twitter:description" content="Your call is important to us. Get a receipt for the time you spent on hold.">
+  <meta name="twitter:description" content="$PLSHOLD is live on Solana. Your call is still on hold. Get a receipt for the wait.">
   <meta name="twitter:image" content="https://saladguy.github.io/please-hold/share.jpg">
   <meta name="twitter:image:alt" content="Please Hold. $PLSHOLD. A bored Earth on a red rotary phone.">
   <link rel="icon" type="image/png" sizes="96x96" href="icon.png">
@@ -49,6 +49,7 @@
     <symbol id="copy-icon" viewBox="0 0 24 24">
       <rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4q-1 0-1-2V5q0-2 2-2h9q2 0 2 2"/>
     </symbol>
+    <symbol id="out" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></symbol>
     <symbol id="burst" viewBox="0 0 36 36"><path d="M18 1v34M1 18h34M6 6l24 24M6 30 30 6" stroke-width="5.6" stroke-linecap="butt"/></symbol>
     <symbol id="send-icon" viewBox="0 0 24 24"><path d="m2 11 20-8-4 18-7-5-3 3v-6Zm6 2 9-6-6 9"/></symbol>
   </svg>
@@ -73,11 +74,15 @@
   <main id="content">
     <section class="wrap hero" aria-labelledby="title">
       <div class="intro">
+        <div class="launch">
+          <strong>Live on Solana</strong>
+          <a href="https://pump.fun/coin/9CrH2ctVkiUEJWkNBTLSi7p3EoAF8Mc4Xp2Rn3tqpump" target="_blank" rel="noopener noreferrer" aria-label="View Please Hold on Pump.fun">Pump.fun<svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
         <h1 id="title">Please<br><span class="word">Hold<span class="dot">.</span></span><span class="tag">$PLSHOLD</span></h1>
-        <p>A Solana meme coin for everyone who’s waited 47 minutes to hear “wrong department.”</p>
+        <p>A meme coin for everyone who’s waited 47 minutes to hear “wrong department.”</p>
         <div class="cta">
           <a class="button dark" href="#receipts"><svg aria-hidden="true"><use href="#slip"/></svg>Make a receipt</a>
-          <a class="button light" href="#coin-info"><svg aria-hidden="true"><use href="#coin"/></svg>Coin info</a>
+          <a class="button light" href="#coin-info"><svg aria-hidden="true"><use href="#coin"/></svg>View mint</a>
         </div>
       </div>
       <div class="illustration">
@@ -215,12 +220,23 @@
           <dl>
             <div><dt>Ticker</dt><dd>$PLSHOLD</dd></div>
             <div><dt>Network</dt><dd>Solana</dd></div>
+            <div><dt>Launched</dt><dd><a href="https://solscan.io/tx/66gQ7GWLZaLHSGrRpTRYqDcb3j9p2yxZ4KHNhtFUb8qhP2ce3jutoiLmAZQqpwXc4Nh6fRtesAAKwdJgFkhu5d6s" target="_blank" rel="noopener noreferrer" aria-label="20 December 2026, view launch transaction on Solscan"><time datetime="2026-12-20T15:28:05Z">20 Dec 2026</time><svg aria-hidden="true"><use href="#out"/></svg></a></dd></div>
+            <div><dt>Creator</dt><dd><a href="https://solscan.io/account/9FggwLrk6zqMLytzLEYbSu4hFppoYH4GrmWaqpQmYrn5" target="_blank" rel="noopener noreferrer" aria-label="View creator 9FggwLrk6zqMLytzLEYbSu4hFppoYH4GrmWaqpQmYrn5 on Solscan">9Fggw…mYrn5<svg aria-hidden="true"><use href="#out"/></svg></a></dd></div>
+            <div><dt>Launch supply</dt><dd>1,000,000,000</dd></div>
           </dl>
-          <div class="contract" id="contract" data-mint="">
-            <h3>Solana mint under review</h3>
-            <div class="mint-field" hidden><code id="address"></code><button id="copy-mint" type="button" disabled hidden>Copy</button></div>
-            <p id="mint-msg" role="status">The address previously shown here was incorrect. Please disregard it. We’ll post the correct mint after checking the creator and launch transaction.</p>
+          <div class="contract" id="contract" data-mint="9CrH2ctVkiUEJWkNBTLSi7p3EoAF8Mc4Xp2Rn3tqpump">
+            <h3>Contract address <span>(Solana mint)</span></h3>
+            <div class="mint-field"><code id="address">9CrH2ctVkiUEJWkNBTLSi7p3EoAF8Mc4Xp2Rn3tqpump</code>
+              <button type="button" id="copy-mint" aria-label="Copy contract address" disabled hidden><svg aria-hidden="true"><use href="#copy-icon"/></svg><span>Copy</span></button>
+            </div>
+            <p id="mint-msg" role="status">We previously listed an incorrect address. Check the full mint above against the launch transaction.</p>
           </div>
+          <nav class="explorers" aria-label="Token and chart links">
+            <a href="https://pump.fun/coin/9CrH2ctVkiUEJWkNBTLSi7p3EoAF8Mc4Xp2Rn3tqpump" target="_blank" rel="noopener noreferrer">Pump.fun<svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://solscan.io/token/9CrH2ctVkiUEJWkNBTLSi7p3EoAF8Mc4Xp2Rn3tqpump" target="_blank" rel="noopener noreferrer">Solscan<svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://dexscreener.com/solana/ARDGnzgsbxeoiVTZHiG6AmhBdMdrj1LS48sGgTPdkWg7" target="_blank" rel="noopener noreferrer" aria-label="DEX Screener for the Pump.fun launch curve">DEX Screener<svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://gmgn.ai/sol/token/9CrH2ctVkiUEJWkNBTLSi7p3EoAF8Mc4Xp2Rn3tqpump" target="_blank" rel="noopener noreferrer">GMGN<svg aria-hidden="true"><use href="#out"/></svg></a>
+          </nav>
           <nav id="official" aria-label="Official project links">
             <a href="https://x.com/ChefMissclick" target="_blank" rel="noopener noreferrer" aria-label="ChefMissclick on X"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M18.5 2h3.4l-7.5 8.6L23.2 22h-6.9l-5.4-7.2L4.6 22H1.2l8.1-9.3L.9 2h7.1l4.9 6.5zm-1.2 18h1.9L7 3.9H5z"/></svg> @ChefMissclick</a>
             <a href="https://t.me/ChefMissclick" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#send-icon"/></svg>Telegram</a>
@@ -247,7 +263,7 @@
           </details>
           <details>
             <summary>How can I check the coin?</summary>
-            <p>Check the full mint and creator against the original Solana transaction. Anyone can reuse a name, ticker, artwork or website link.</p>
+            <p>In <a href="#coin-info">the coin details</a>, open the launch date to see the Solana transaction. Compare all 44 characters of the mint and check that 9Fggw…mYrn5 signed as creator. The DEX Screener link shows the original Pump.fun launch curve.</p>
           </details>
           <details>
             <summary>Who’s on the other end?</summary>
