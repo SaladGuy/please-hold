@@ -1,20 +1,10 @@
 # Please Hold · $PLSHOLD
 
-[Please Hold](https://saladguy.github.io/please-hold/) is live on Solana. It’s a meme coin for anyone who’s been told their call is important.
+[Please Hold](https://saladguy.github.io/please-hold/) is a Solana meme project for anyone who’s been told their call is important.
 
-## Launch
+## Solana mint under review
 
-[$PLSHOLD launched on Pump.fun](https://pump.fun/coin/9pNnnpZvXMe7mLqgmbzQhbVYsE7FLxc3kgjoiLkvpump) on 20 December 2026 at 15:28:14 UTC. The [creation transaction](https://solscan.io/tx/2ywrYM9ErG3fLBTp4sdQeRp3AvsaSpZx751NY4uvpAEqBmkfcymhjnzHN4Sxsx5oyWcKjmPx5xMmGyAZfeWR3H88) minted 1,000,000,000 tokens with six decimals.
-
-**Solana mint**
-
-```text
-9pNnnpZvXMe7mLqgmbzQhbVYsE7FLxc3kgjoiLkvpump
-```
-
-[Solscan](https://solscan.io/token/9pNnnpZvXMe7mLqgmbzQhbVYsE7FLxc3kgjoiLkvpump) · [Pump.fun launch curve on DEX Screener](https://dexscreener.com/solana/DRnRPN6aJU5AzzkL4RWpQUJrr2w2mWXGygU1D5XbVaQ1) · [GMGN](https://gmgn.ai/sol/token/9pNnnpZvXMe7mLqgmbzQhbVYsE7FLxc3kgjoiLkvpump)
-
-Compare the entire mint before relying on any listing. Anyone can reuse a name, ticker or logo.
+The previously published address was incorrect. Please disregard the old address and its token links. A matching name, ticker, artwork or website does not establish who created a token.
 
 ## Time Receipts
 
@@ -28,8 +18,6 @@ This website never needs a wallet or a signature. Time Receipts are for fun and 
 ## Maintaining the site
 
 The website uses static HTML, CSS and JavaScript with no build system or API credentials. GitHub Pages serves the root of the main branch over HTTPS. Keep the public path at `/please-hold/` for the canonical link, link previews, sitemap and error page.
-
-The full mint is visible without JavaScript. The copy button appears only when the static `data-mint` matches the address shown in `#address` and decodes to 32 bytes. Keep links pinned to this mint. The DEX Screener link identifies the original bonding curve. If migration occurs, verify the new pool against the mint and label it separately.
 
 The styles and scripts have integrity checks. After editing an asset, refresh its integrity value in the HTML, keeping the `sha384-` prefix. Use the first ten hex characters of the digest for the `?v=` cache key. The stylesheet is referenced in both HTML pages. Preserve LF line endings.
 
