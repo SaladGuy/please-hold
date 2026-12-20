@@ -196,8 +196,7 @@ byId('share').onclick = async () => {
 
 byId('closefb').onclick = () => byId('fallback').close()
 
-// Only the owner-edited, static data-mint may supply the public identifier.
-// A well-formed 32-byte address still needs independent verification by the owner.
+// Only copy the published mint when it matches the visible address.
 function validMint(value) {
   if (typeof value !== 'string' || value.length < 32 || value.length > 44) return false
   const alphabet = '123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz'
@@ -212,16 +211,20 @@ function validMint(value) {
 }
 
 const mint = byId('contract').dataset.mint
-if (validMint(mint)) {
-  byId('address').textContent = mint
+if (validMint(mint) && byId('address').textContent === mint) {
+  byId('copy-mint').hidden = false
   byId('copy-mint').disabled = false
-  byId('mint-msg').textContent = 'Check the full address against the official launch announcement.'
   byId('copy-mint').onclick = async () => {
     try {
       await navigator.clipboard.writeText(mint)
       byId('mint-msg').textContent = 'Address copied. Check the full text after pasting.'
     } catch {
-      byId('mint-msg').textContent = 'Select the full address above and copy it manually.'
+      const range = document.createRange()
+      range.selectNodeContents(byId('address'))
+      const selection = window.getSelection()
+      selection?.removeAllRanges()
+      selection?.addRange(range)
+      byId('mint-msg').textContent = 'Clipboard unavailable. Copy the full address manually.'
     }
   }
 }

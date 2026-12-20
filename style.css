@@ -57,6 +57,15 @@ svg {display:block;width:1.26em;height:1.26em;flex:none;fill:none;stroke:current
 /* Front cover */
 .hero {display:grid;grid-template-columns:52% 48%;align-items:center;padding:clamp(52px,4.7vw,80px) 0 clamp(58px,5.2vw,90px)}
 .intro {padding-left:2.3%}
+.launch,.launch strong,.launch a,.explorers a,dd a {display:inline-flex;align-items:center}
+.launch {display:flex;gap:.88rem;margin-bottom:clamp(16px,1.5vw,25px);font-size:clamp(.95rem,1.15vw,1.14rem)}
+.launch strong {gap:.56em;letter-spacing:-.02em}
+.launch strong::before {content:"";width:.63em;height:.63em;border:2px solid;border-radius:50%;background:var(--lime)}
+.launch a {position:relative;padding-left:.88rem}
+.launch a::before {content:"";position:absolute;left:0;height:1em;border-left:1.5px solid}
+.launch a,.explorers a,.answers a {font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.launch a:hover,.explorers a:hover,.answers a:hover,dd a:hover {text-decoration-thickness:2.5px}
+.launch svg,.explorers svg,dd svg {width:.86em;height:.86em;margin-left:.23em}
 h1,h2 {font-weight:700;letter-spacing:-.041em;line-height:.98;-webkit-text-stroke:.022em}
 h1 {font-size:clamp(6.3rem,12.5vw,12.15rem);line-height:.85;margin-left:-.044em;letter-spacing:-.05em;-webkit-text-stroke:.032em;white-space:nowrap}
 .word {display:inline-block}
@@ -255,7 +264,7 @@ textarea {min-width:0}
 /* Identity, project links and disclosures */
 .details {background:var(--lilac);border-bottom:var(--edge)}
 .about {grid-template-columns:41.5% 48%;gap:10.5%}
-.about>div {min-width:0}
+.about>div {min-width:0;container-type:inline-size}
 .mars {border:3px solid var(--ink);border-radius:29px;transform:rotate(-4deg);box-shadow:6px 8px var(--ink);width:100%}
 .about p {max-width:28em;margin:.78em 0}
 .about dl {margin-top:1.7rem;border-top:2px solid}
@@ -266,14 +275,30 @@ dd {text-align:right;font-family:Receipt,monospace;font-size:1rem}
 .contract h3 {font-size:1.11rem}
 .contract h3 span {font-weight:400}
 .mint-field {background:var(--paper);margin-top:.58rem;border:var(--edge);border-radius:12px;justify-content:space-between;gap:10px;padding:6px 6px 6px 13px}
-#address {font-family:Receipt,monospace;display:block;overflow-wrap:anywhere;user-select:all;line-height:1.55;min-width:0}
+#address {font:400 .95rem/1.55 Receipt,monospace;display:block;overflow-wrap:anywhere;user-select:all;min-width:0}
 #copy-mint {background:var(--ink);color:white;min-height:44px;border-radius:8px;font-size:.96rem;padding:10px 14px;flex:none}
 #copy-mint:disabled {opacity:1;background:#e6e1d7;color:#56534c}
 #mint-msg {font-size:1rem;max-width:36em;margin:.75em 0 0}
+.explorers {display:flex;align-items:center;gap:0 1.25rem;flex-wrap:wrap;margin-top:.7rem}
+.explorers a {min-height:42px}
+@container (max-width:34rem) {
+  #address {max-width:22.25ch}
+}
+@container (max-width:21rem) {
+  #copy-mint span {display:none}
+}
+@container (max-width:18rem) {
+  #address {font-size:.875rem}
+}
 #official {gap:12px;flex-wrap:wrap;margin-top:1.55rem}
 #official a {background:var(--paper);font-size:1rem;min-height:44px;padding:.65rem 1rem}
 #official a:first-child {background:var(--gold)}
 #official a svg {width:1.1em}
+@container (max-width:28rem) {
+  .explorers {display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:2rem}
+  #official a:first-child {flex-basis:100%}
+  #official a {flex:1}
+}
 .faq {background:var(--paper)}
 .questions {grid-template-columns:34% 60%;gap:6%;align-items:start;padding-block:clamp(64px,7vw,112px)}
 .answers {border-top:var(--edge)}
@@ -343,7 +368,7 @@ footer {background:var(--gold);border-top:var(--edge)}
   .close-line,#menu[aria-expanded=true] .open-line {display:none}
   #menu[aria-expanded=true] .close-line {display:block}
   #music {margin-left:auto;font-size:.93rem}
-  .hero {grid-template-columns:1fr;gap:27px;padding:38px 0 32px}
+  .hero {grid-template-columns:1fr;gap:27px;padding:26px 0 32px}
   .intro {justify-self:center;max-width:470px}
   h1 {font-size:clamp(4rem,24.5vw,7.8rem)}
   .intro p {font-size:1.16rem;line-height:1.36;max-width:23em;letter-spacing:-.028em;margin:19px 0 22px}
@@ -398,8 +423,6 @@ footer {background:var(--gold);border-top:var(--edge)}
   #tabs button {font-size:.92rem}
   .brand {font-size:1.23rem}
   #watch {font-size:1.38rem}
-  #official a:first-child {flex-basis:100%}
-  #official a {flex:1}
 }
 @media (max-width:360px) {
   .cta {gap:10px}
